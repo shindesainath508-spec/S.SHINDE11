@@ -1,0 +1,7 @@
+{
+  "name": "Weather",
+  "description": "Real-time weather, 7-day forecast, interactive weather map, custom alert thresholds, offline caching, and home screen widget.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+

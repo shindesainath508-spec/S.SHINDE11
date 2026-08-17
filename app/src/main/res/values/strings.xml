@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Weather</string>
+    <string name="widget_description">Displays current live temperature and weather condition</string>
+</resources>
